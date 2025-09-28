@@ -1,0 +1,15 @@
+node_modules/
+client/
+dist
+logs
+.gitconfig
+.env
+.env-dev
+deploy-to-ecr.sh
+
+# yarn-error.log
+# package-lock.json
+deploy-to-ecr.sh
+package-lock.json
+yarn.lock
+.codegpt
